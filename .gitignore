@@ -1,2 +1,6 @@
-.zig-cache/
-zig-out/
+~$*
+*.tmp
+*.CWR
+*.FLD
+*.mp4
+*.avi
